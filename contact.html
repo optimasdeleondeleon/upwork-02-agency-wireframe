@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Start a project with FORMA. Tell us about your goals and we'll respond within one business day with a tailored proposal.">
+  <title>Contact — FORMA Agency</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" role="banner">
+    <nav class="nav__inner" aria-label="Main navigation">
+      <a href="index.html" class="nav__logo" aria-label="FORMA Agency home">FOR<span>MA</span></a>
+      <ul class="nav__links" role="list">
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary nav__cta">Get In Touch</a>
+      <button class="nav__hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav__mobile" id="mobile-nav" role="dialog" aria-label="Mobile navigation menu">
+      <a href="work.html">Work</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow" data-animate="fade-in">Let's Work Together</span>
+        <h1 id="page-title" data-animate="fade-up">Tell us about<br>your project</h1>
+        <p data-animate="fade-up">We respond to every inquiry within one business day. The first conversation is free — no commitment, no sales pressure. Just a genuine conversation about how we can help.</p>
+      </div>
+    </section>
+
+    <!-- ================================
+         CONTACT LAYOUT
+         ================================ -->
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Contact Info -->
+          <div class="contact-info" data-animate="fade-right">
+            <h2 id="contact-heading">Get in touch</h2>
+            <p>Whether you have a fully scoped brief or just an early idea, we're happy to explore whether we're the right fit for your goals.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div class="contact-detail-icon icon-email" aria-hidden="true"></div>
+                <div class="contact-detail-content">
+                  <strong>Email us</strong>
+                  <span>hello@formaagency.com</span>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-detail-icon icon-phone" aria-hidden="true"></div>
+                <div class="contact-detail-content">
+                  <strong>Call us</strong>
+                  <span>+1 (415) 555-0192</span>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-detail-icon icon-location" aria-hidden="true"></div>
+                <div class="contact-detail-content">
+                  <strong>Visit us</strong>
+                  <span>580 Market Street, Suite 300<br>San Francisco, CA 94104</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div>
+              <h4 style="margin-bottom: 1rem; font-size:1rem;">Typical response time</h4>
+              <div style="display:flex; flex-direction:column; gap:0.75rem;">
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span style="font-size:0.9rem; color:var(--color-text-muted);">New project inquiry</span>
+                  <span style="font-size:0.875rem; font-weight:600; color:var(--color-navy); background:var(--color-blue-light); padding:3px 10px; border-radius:100px;">&lt; 24 hours</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span style="font-size:0.9rem; color:var(--color-text-muted);">Initial proposal</span>
+                  <span style="font-size:0.875rem; font-weight:600; color:var(--color-navy); background:var(--color-blue-light); padding:3px 10px; border-radius:100px;">48 hours</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                  <span style="font-size:0.9rem; color:var(--color-text-muted);">Project kick-off</span>
+                  <span style="font-size:0.875rem; font-weight:600; color:var(--color-navy); background:var(--color-blue-light); padding:3px 10px; border-radius:100px;">1–2 weeks</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div data-animate="fade-left">
+            <div class="contact-form">
+              <form id="contact-form" novalidate aria-label="Project inquiry form">
+                <div class="form-grid">
+
+                  <div class="form-group">
+                    <label for="first-name">First name <span style="color:#EF4444" aria-hidden="true">*</span></label>
+                    <input
+                      type="text"
+                      id="first-name"
+                      name="first_name"
+                      placeholder="Jane"
+                      required
+                      autocomplete="given-name"
+                    >
+                  </div>
+
+                  <div class="form-group">
+                    <label for="last-name">Last name <span style="color:#EF4444" aria-hidden="true">*</span></label>
+                    <input
+                      type="text"
+                      id="last-name"
+                      name="last_name"
+                      placeholder="Smith"
+                      required
+                      autocomplete="family-name"
+                    >
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">Work email <span style="color:#EF4444" aria-hidden="true">*</span></label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="jane@company.com"
+                      required
+                      autocomplete="email"
+                    >
+                  </div>
+
+                  <div class="form-group">
+                    <label for="company">Company</label>
+                    <input
+                      type="text"
+                      id="company"
+                      name="company"
+                      placeholder="Acme Corp"
+                      autocomplete="organization"
+                    >
+                  </div>
+
+                  <div class="form-group full-width">
+                    <label for="service">Primary service interest <span style="color:#EF4444" aria-hidden="true">*</span></label>
+                    <select id="service" name="service" required>
+                      <option value="" disabled selected>Select a service…</option>
+                      <option value="branding">Brand Identity</option>
+                      <option value="web">Web Design &amp; Development</option>
+                      <option value="strategy">Digital Strategy</option>
+                      <option value="seo">SEO &amp; Growth</option>
+                      <option value="content">Content &amp; Copywriting</option>
+                      <option value="performance">Performance Marketing</option>
+                      <option value="multiple">Multiple services / Not sure yet</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group full-width">
+                    <label for="budget">Project budget range <span style="color:#EF4444" aria-hidden="true">*</span></label>
+                    <select id="budget" name="budget" required>
+                      <option value="" disabled selected>Select a budget range…</option>
+                      <option value="under5k">Under $5,000</option>
+                      <option value="5k-15k">$5,000 – $15,000</option>
+                      <option value="15k-30k">$15,000 – $30,000</option>
+                      <option value="30k-75k">$30,000 – $75,000</option>
+                      <option value="75k-plus">$75,000+</option>
+                      <option value="ongoing">Ongoing retainer</option>
+                      <option value="unsure">Not sure yet</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group full-width">
+                    <label for="message">Tell us about your project <span style="color:#EF4444" aria-hidden="true">*</span></label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      placeholder="Describe your project, goals, timeline, and anything else that will help us prepare for a great first conversation…"
+                      required
+                    ></textarea>
+                  </div>
+
+                </div>
+
+                <div class="form-footer">
+                  <p class="form-privacy">
+                    We respect your privacy. Your information is never shared with third parties.
+                  </p>
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    Send Message &nbsp;→
+                  </button>
+                </div>
+              </form>
+
+              <!-- Success state -->
+              <div class="form-success" role="alert" aria-live="polite">
+                <div class="success-icon" aria-hidden="true"></div>
+                <h3>Message sent!</h3>
+                <p>Thanks for reaching out. We'll review your project details and respond within one business day.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================
+         TRUST STRIP
+         ================================ -->
+    <section class="section section--gray" aria-label="Trust indicators">
+      <div class="container">
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:2rem; text-align:center;" data-animate-stagger>
+
+          <div style="padding: 2rem; background:white; border-radius:16px; border:1px solid var(--color-border);">
+            <div style="font-size:2.5rem; font-weight:900; color:var(--color-blue); opacity:0.3; line-height:1; margin-bottom:0.75rem;" aria-hidden="true">01</div>
+            <h4 style="margin-bottom:8px;">Submit your brief</h4>
+            <p style="font-size:0.9rem;">Tell us about your goals, timeline, and budget using the form above.</p>
+          </div>
+
+          <div style="padding: 2rem; background:white; border-radius:16px; border:1px solid var(--color-border);">
+            <div style="font-size:2.5rem; font-weight:900; color:var(--color-blue); opacity:0.3; line-height:1; margin-bottom:0.75rem;" aria-hidden="true">02</div>
+            <h4 style="margin-bottom:8px;">Discovery call</h4>
+            <p style="font-size:0.9rem;">We'll schedule a 30-minute call to dive deeper and ask the right questions.</p>
+          </div>
+
+          <div style="padding: 2rem; background:white; border-radius:16px; border:1px solid var(--color-border);">
+            <div style="font-size:2.5rem; font-weight:900; color:var(--color-blue); opacity:0.3; line-height:1; margin-bottom:0.75rem;" aria-hidden="true">03</div>
+            <h4 style="margin-bottom:8px;">Tailored proposal</h4>
+            <p style="font-size:0.9rem;">Receive a scoped, priced proposal within 48 hours of our conversation.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo" aria-label="FORMA Agency home">FOR<span>MA</span></a>
+          <p>We craft digital experiences that drive measurable growth. Strategy, design, and execution — all under one roof.</p>
+          <div class="footer__social">
+            <a href="#" class="social-link" aria-label="X (Twitter)">X</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="Instagram">IG</a>
+            <a href="#" class="social-link" aria-label="Dribbble">Dr</a>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="Work links">
+          <h4>Work</h4>
+          <ul>
+            <li><a href="work.html">Portfolio</a></li>
+            <li><a href="work.html">Case Studies</a></li>
+            <li><a href="work.html">Results</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav" aria-label="Services links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Branding</a></li>
+            <li><a href="services.html">Web Design</a></li>
+            <li><a href="services.html">Digital Strategy</a></li>
+            <li><a href="services.html">SEO &amp; Growth</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav" aria-label="Company links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#team">Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 FORMA Agency. All rights reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp;
+          <a href="#">Terms of Service</a> &nbsp;&middot;&nbsp;
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
